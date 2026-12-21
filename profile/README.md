@@ -134,9 +134,9 @@ A machine learning pipeline designed to predict diamond value categories through
 
 ## Our Team
 
-<table width="100%">
+<table>
 <tbody>
-<tr>
+<tr width="100%">
 <td>
 <img src="https://images.weserv.nl/?url=github.com/Hades-Highness.png%3Fsize%3D96&w=48&h=48&fit=cover&mask=circle&mbg=%230d1117"
      width="32" height="32" alt="Hades-Highness" />
@@ -177,13 +177,7 @@ potential projects with Nova Labs?
 ---
 
 <div align="center">
-
-**NOVA LABS**
-
-*Engineering intelligence. Building what matters.*
-
-© 2026 Nova Labs
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC143C,60:8B0000,100:280000&height=100&section=footer" width="100%" />
+  
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC143C,60:8B0000,100:280000&height=100&section=footer&desc=Engineering%20intelligence.%20Building%20what%20matters&text=©%202026%20Nova%20Labs&fontColor=ffffff&fontSize=12&descSize=10&descAlign=50&descAlignY=70" width="100%" />
 
 </div>
