@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280000,40:8B0000,100:DC143C&height=220&section=header&text=NOVA%20LABS&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=INTELLIGENCE%20%E2%80%A2%20ENGINEERING%20%E2%80%A2%20INNOVATION&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280000,40:8B0000,100:280000&height=220&section=header&text=NOVA%20LABS&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=INTELLIGENCE%20%E2%80%A2%20ENGINEERING%20%E2%80%A2%20INNOVATION&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
 
 ### Engineering intelligence. Building what matters.
 
@@ -184,6 +184,6 @@ potential projects with Nova Labs?
 
 <div align="center">
   
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC143C,60:8B0000,100:280000&height=100&section=footer&desc=Engineering%20intelligence.%20Building%20what%20matters&text=©%202026%20Nova%20Labs&fontColor=ffffff&fontSize=12&descSize=10&descAlign=50&descAlignY=70" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280000,60:8B0000,100:280000&height=100&section=footer&desc=Engineering%20intelligence.%20Building%20what%20matters&text=©%202026%20Nova%20Labs&fontColor=ffffff&fontSize=12&descSize=10&descAlign=50&descAlignY=70" width="100%" />
 
 </div>
