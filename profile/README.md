@@ -134,33 +134,39 @@ A machine learning pipeline designed to predict diamond value categories through
 
 ## Our Team
 
-<table>
-<tbody>
-<tr width="100%">
-<td>
-<img src="https://images.weserv.nl/?url=github.com/Hades-Highness.png%3Fsize%3D96&w=48&h=48&fit=cover&mask=circle&mbg=%230d1117"
-     width="32" height="32" alt="Hades-Highness" />
-<td>
-  <b> Hades Highness</b>
-</td>
-</td>
-<td>Founder - Core Dev</td>
-<td>AI Engineering</td>
-</tr>
-<tr>
-<td>
-<a href="https://github.com/inayaah">
-  <img src="https://images.weserv.nl/?url=github.com/inayaah.png%3Fsize%3D96&w=48&h=48&fit=cover&mask=circle"
-       width="32" height="32"
-       alt="inayaah" />
-</a>
-<td>
-  <b> Pinky Jannatul Ferdous</b>
-</td>
-<td>Co-Founder - Core Dev</td>
-<td>AI Engineering</td>
-</tr>
-</tbody>
+<table width="100%">
+  <tbody>
+    <tr>
+      <td>
+        <a href="https://github.com/Hades-Highness">
+          <img src="https://images.weserv.nl/?url=github.com/Hades-Highness.png&w=80&h=80&fit=cover&mask=circle&mbg=%230d1117"
+               width="40" height="40" align="center" />
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/Hades-Highness">
+          <b>Hades Highness</b>
+        </a>
+      </td>
+      <td>Founder & Core Developer</td>
+      <td>AI Engineering</td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/inayaah">
+          <img src="https://images.weserv.nl/?url=github.com/inayaah.png&w=80&h=80&fit=cover&mask=circle"
+               width="40" height="40" align="center" />
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/inayaah">
+          <b>Pinky Jannatul Ferdous</b>
+        </a>
+      </td>
+      <td>Co-Founder & Core Developer</td>
+      <td>AI Engineering</td>
+    </tr>
+  </tbody>
 </table>
 
 ## Get in Touch
